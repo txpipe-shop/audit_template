@@ -447,6 +447,11 @@
       #v(1em)
 
       #finding.resolution
+
+      #v(3em)
+      #align(right)[
+        _Back to #link(<Findings>)[List of Findings]_
+      ]
     ]
 
     pagebreak()

@@ -93,7 +93,7 @@ See @fig:example for an example transaction diagram.
 
 #pagebreak()
 
-= Findings
+= Findings <Findings>
 #v(1em)
 #findings(tag: "XXX", items: ( // tag: client identifier (e.g. "IND", "BUT")
                                // IDs are generated as TAG-XNN, where X is
