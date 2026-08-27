@@ -14,6 +14,7 @@
 #let resolved = rgb("#73D480")
 #let acknowledged = rgb("#F1A03A")
 #let identified = rgb("#ED706B")
+#let unknown = rgb("#665555")
 
 // other colors
 #let table_header = rgb("#E5E5E5")
@@ -357,8 +358,12 @@
               resolved
             } else if row.status == "Acknowledged"  {
               acknowledged
-            } else {
+            } else if row.status == "Informed"  {
               identified
+            } else if row.status == "Identified"  {
+              identified
+            } else {
+              unknown
             }
           )[
             #set align(horizon + center)
@@ -415,8 +420,12 @@
             resolved
           } else if finding.status == "Acknowledged"  {
             acknowledged
-          } else {
+          } else if finding.status == "Informed"  {
             identified
+          } else if finding.status == "Identified"  {
+            identified
+          } else {
+            unknown
           }
         )[
           #set align(horizon + center)

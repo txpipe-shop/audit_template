@@ -105,7 +105,7 @@ See @fig:example for an example transaction diagram.
                            // as a recommendation
     severity: "Critical",  // Critical (0), Major (1), Minor (2), Info (3)
                            // determines the X digit in the finding ID
-    status: "Resolved",    // Resolved, Acknowledged, Identified
+    status: "Resolved",    // Resolved, Acknowledged, Informed, Identified
     category: "Bug",       // Bug, Redundancy, Optimization, Robustness, etc.
     commit: "",            // commit hash at which it was arranged to perform
                            // the audit. If the codebase is updated, a new
