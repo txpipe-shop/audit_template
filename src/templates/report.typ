@@ -113,19 +113,23 @@
   pagebreak()
   set page(numbering: "1", number-align: center, fill: none)
 
+set par(justify: true)
+  align(horizon)[
+    Disclaimer. This report is a time-boxed security review of the artifacts, commits and file hashes identified herein, performed to the best of TxPipe's knowledge, skill and experience through manual expert code review combined with AI-assisted analysis, with all findings validated by qualified human auditors; it is a snapshot in time, covers only the issues actually identified within the stated scope and assessment period, does not claim to detect every vulnerability, and does not extend to any change made to the code afterwards. This report does not constitute an authorization, certification, endorsement or approval by TxPipe for the reviewed system to be deployed on mainnet, released publicly, or used to handle real assets or user funds, nor does it constitute legal, regulatory, financial or investment advice: that decision, and the acceptance of any residual risk, rests solely with the client, which TxPipe recommends supports with additional independent audits and an open bug bounty programme. This report is addressed to the client, may not be relied upon by third parties, and is subject in full to the terms and conditions set out in #link(<appendix>)[Appendix A].
+  ]
+  pagebreak()
+
   // Table of contents.
   outline(depth: 2, indent: auto)
   pagebreak()
 
   // Main body.
-  set par(justify: true)
-
   body
 
   show: backmatter
 
   [
-    = Appendix
+    = Appendix <appendix>
 
     #v(1em)
 
