@@ -12,6 +12,7 @@
   title: "[TITLE]",
   // date: "[DATE]", // Default: Today.
   audited_files: audited_files,
+  is_draft: true,
 )
 
 = Summary
