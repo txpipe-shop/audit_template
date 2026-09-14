@@ -125,3 +125,11 @@ See @fig:example for an example transaction diagram.
     ],
   ),
 ))
+
+= Minor issues
+
+In this section we list some issues we found that do not qualify as findings
+such as typos, coding style, naming, etc.
+We used the Github issues system to report them.
+
+- #link("https://github.com/midnight-reserve-contracts/issues/<number>")[Issue \#<number>: <title>]
