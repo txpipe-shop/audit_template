@@ -1,9 +1,5 @@
 #import "@preview/one-liner:0.3.0": shrink-to-width
 
-// helpers for auto-numbered finding IDs
-#let _severity_digit(sev) = if sev == "Critical" { "0" } else if sev == "Major" { "1" } else if sev == "Minor" { "2" } else { "3" }
-#let _pad2(n) = if n < 10 { "0" + str(n) } else { str(n) }
-
 // severity colors
 #let critical = rgb("#EB6F92")
 #let major = rgb("#EA9A97")
@@ -315,15 +311,14 @@ set par(justify: true)
 
 #let finding_titles = ("Category", "Commit", "Severity", "Status")
 
-#let findings(items: (), tag: "") = {
-  let counts = ("Critical": 0, "Major": 0, "Minor": 0, "Info": 0)
-  let numbered = ()
+#let findings(items: ()) = {
   for item in items {
-    let n = counts.at(item.severity) + 1
-    counts.insert(item.severity, n)
-    numbered.push(item + (id: tag + "-" + _severity_digit(item.severity) + _pad2(n)))
+    assert(
+      type(item.at("id", default: none)) == str,
+      message: "finding " + repr(item.title)
+        + " needs an explicit `id` string, e.g. id: \"XXX-001\"",
+    )
   }
-  let items = numbered.sorted(key: item => _severity_digit(item.severity))
 
   grid(
     columns: (1fr, 46%, 1fr, 1fr),
